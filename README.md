@@ -4,6 +4,9 @@
 
 <!-- Custom Industry AI Agents samples leveraging Joule Studio(LCNC), Joule Studio Code Editor(Low-Code) and SAP Cloud SDK for AI  -->
 
+# ATTETION
+> All `package.json` and `package-lock.json` files in this repository have been renamed to `package.txt` and `package-lock.txt`. After cloning the content, please rename them back to their original names and run an `npm audit fix --force` after `npm install`.
+
 ## Descriptions
 <!-- Please include SEO-friendly description -->
 This GitHub repository contains a collection of Custom Industry AI Agent samples presented during the webinar series [Reimagine your customer’s business processes with AI Agents](https://partneredge.sap.com/en/library/education/products/btp/build/e_ep_use-cases_ai-foundation.html?#accordion-panel-section-libraryItem-descriptionSection-accordionitem_694022). 
