@@ -5,7 +5,8 @@
 <!-- Custom Industry AI Agents samples leveraging Joule Studio(LCNC), Joule Studio Code Editor(Low-Code) and SAP Cloud SDK for AI  -->
 
 # ATTETION
-> All `package.json` and `package-lock.json` files in this repository have been renamed to `package.txt` and `package-lock.txt`. After cloning the content, please rename them back to their original names and run an `npm audit fix --force` after `npm install`.
+> 1. All `package.json` and `package-lock.json` files in this repository have been renamed to `package.txt` and `package-lock.txt`. After cloning the content, please rename them back to their original names and run an `npm audit fix --force` after `npm install`.
+> 2. All `requirements.txt` files in this repository have been renamed to `requirements.bak`. After cloning the content, please rename them back to their original name.
 
 ## Descriptions
 <!-- Please include SEO-friendly description -->
